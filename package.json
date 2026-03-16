@@ -1,0 +1,21 @@
+{
+  "name": "miniproject",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Role-Based Decision Simulation Platform (MERN)",
+  "scripts": {
+    "dev": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File scripts/dev.ps1",
+    "build": "npm run build -w client",
+    "lint": "npm run lint -w client"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

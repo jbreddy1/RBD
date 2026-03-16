@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg: 240 10% 4%;
+  --fg: 210 20% 98%;
+  --card: 240 10% 7%;
+  --card-fg: 210 20% 98%;
+  --muted: 240 7% 14%;
+  --muted-fg: 215 20% 70%;
+  --border: 240 6% 18%;
+  --primary: 262 83% 58%;
+  --primary-fg: 210 20% 98%;
+  --ring: 262 83% 58%;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 650px at 20% -10%, rgba(168, 85, 247, 0.35), transparent 60%),
+    radial-gradient(800px 600px at 110% 0%, rgba(59, 130, 246, 0.20), transparent 55%),
+    hsl(var(--bg));
+  color: hsl(var(--fg));
+}
+
+a,
+button,
+select {
+  cursor: pointer;
+}
+
+/* smoother “premium” feel */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+::selection {
+  background: rgba(168, 85, 247, 0.35);
+}
+
