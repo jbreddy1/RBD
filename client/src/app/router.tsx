@@ -7,6 +7,7 @@ import { LoginPage } from '../pages/Login'
 import { RegisterPage } from '../pages/Register'
 import { ScenariosPage } from '../pages/Scenarios'
 import { ProtectedApp } from './ProtectedApp'
+import { ScenarioRunPage } from '../pages/ScenarioRun'
 
 export const router = createBrowserRouter([
   { path: '/', element: <LandingPage /> },
@@ -22,6 +23,7 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <DashboardPage /> },
       { path: 'scenarios', element: <ScenariosPage /> },
+      { path: 'scenarios/:id', element: <ScenarioRunPage /> },
       { path: 'analytics', element: <AnalyticsPage /> },
     ],
   },

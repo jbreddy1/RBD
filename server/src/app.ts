@@ -4,6 +4,7 @@ import express from 'express'
 import { env } from './env'
 import { authRouter } from './routes/auth'
 import { attachUser } from './auth/middleware'
+import { scenariosRouter } from './routes/scenarios'
 
 function parseOrigins(value?: string) {
   if (!value) return []
@@ -35,6 +36,7 @@ export function createApp() {
   })
 
   app.use('/api/auth', authRouter)
+  app.use('/api/scenarios', scenariosRouter)
 
   return app
 }
